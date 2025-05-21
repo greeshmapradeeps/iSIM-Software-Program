@@ -25,7 +25,7 @@ import pyglet, numpy
 	## Changed saving data to D:/, which has more free space for a session
 	## APC 16-Mar-2017
 
-pyglet.options['shadow_window'] = False## uncommented on 19/5/25-GPS
+# pyglet.options['shadow_window'] = False## uncommented on 19/5/25-GPS
 from pyglet.window import mouse, key
 from arrayimage import ArrayInterfaceImage
 from simple_tif import array_to_tif
