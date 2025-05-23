@@ -1703,8 +1703,8 @@ class Display_GUI:
         scaled_galvo_parked_position = (self.galvo_parked_position * 1.0 /
                                         (self.galvo_amplitude + 1e-12))
         voltage[0].append(
-            scaled_galvo_parked_position * numpy.ones((max(
-                parking_points, delay_points, first_z_motion_points))))
+            scaled_galvo_parked_position * numpy.ones((int(max(
+                parking_points, delay_points, first_z_motion_points)))))
         voltage[0][-1][-parking_points:-(parking_points//4)
                        ] = numpy.linspace(
                            scaled_galvo_parked_position, 1,
