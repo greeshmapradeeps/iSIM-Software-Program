@@ -1782,6 +1782,7 @@ class Display_GUI:
         if final_z_position_microns is not None:
             move_points.append(final_z_position_microns)
             z_positions_microns.append(final_z_position_microns)
+        move_points = numpy.array(move_points, dtype=numpy.uint)
         voltage[1][:] = self.z_position_to_piezo_voltage(
             self.z_piezo_position_microns)
         if z_motion_time > 0:
@@ -1834,8 +1835,8 @@ class Display_GUI:
                                rep*repetition_points +
                                c*(num_sweeps*self.daq_points_per_sweep +
                                   delay_points))
-                voltage[2][start_point] = 1 #Trigger high
-                voltage[2][start_point + delay_points] = -1 #Trigger goes low
+                voltage[2][int(start_point)] = 1 #Trigger high
+                voltage[2][int(start_point + delay_points)] = -1 #Trigger goes low
         voltage[2] = 3 * numpy.cumsum(voltage[2]) #Camera trigger needs ~3 volts
         voltage[2][-1] = 0
 
@@ -1858,7 +1859,7 @@ class Display_GUI:
         print "Colors:", colors
         for rep in range(repetitions):
             for c, col in enumerate(colors):
-                start_point = (first_exposure_point +
+                start_point = int(first_exposure_point +
                                rep*repetition_points +
                                c*(num_sweeps * self.daq_points_per_sweep +
                                   delay_points))
