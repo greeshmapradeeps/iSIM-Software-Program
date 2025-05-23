@@ -246,7 +246,7 @@ class Display:
   #      icon16 = pyglet.image.load('D:/amsim_code/microscope-icon16.png')	# Don't have these files yet
    #     icon32 = pyglet.image.load('D:/amsim_code/microscope-icon32.png')	# Just try commenting out for now APC 5-Dec-2014
   #      self.window.set_icon(icon16, icon32)								#
-        self.fps_display = pyglet.clock.ClockDisplay()
+        self.fps_display = pyglet.window.FPSDisplay(self.window)  # pyglet.clock.ClockDisplay()
         self.image_x, self.image_y, self.image_scale = 0, 0, 1.0
         self.mouse_hover_pixel_display = pyglet.text.Label(
             '%i, %i, %i'%(0, 0, 0),
@@ -1703,8 +1703,8 @@ class Display_GUI:
         scaled_galvo_parked_position = (self.galvo_parked_position * 1.0 /
                                         (self.galvo_amplitude + 1e-12))
         voltage[0].append(
-            scaled_galvo_parked_position * numpy.ones((max(
-                parking_points, delay_points, first_z_motion_points))))
+            scaled_galvo_parked_position * numpy.ones((int(max(
+                parking_points, delay_points, first_z_motion_points)))))
         voltage[0][-1][-parking_points:-(parking_points//4)
                        ] = numpy.linspace(
                            scaled_galvo_parked_position, 1,
@@ -1782,6 +1782,7 @@ class Display_GUI:
         if final_z_position_microns is not None:
             move_points.append(final_z_position_microns)
             z_positions_microns.append(final_z_position_microns)
+        move_points = numpy.array(move_points, dtype=numpy.uint)
         voltage[1][:] = self.z_position_to_piezo_voltage(
             self.z_piezo_position_microns)
         if z_motion_time > 0:
@@ -1834,8 +1835,8 @@ class Display_GUI:
                                rep*repetition_points +
                                c*(num_sweeps*self.daq_points_per_sweep +
                                   delay_points))
-                voltage[2][start_point] = 1 #Trigger high
-                voltage[2][start_point + delay_points] = -1 #Trigger goes low
+                voltage[2][int(start_point)] = 1 #Trigger high
+                voltage[2][int(start_point + delay_points)] = -1 #Trigger goes low
         voltage[2] = 3 * numpy.cumsum(voltage[2]) #Camera trigger needs ~3 volts
         voltage[2][-1] = 0
 
@@ -1858,7 +1859,7 @@ class Display_GUI:
         print "Colors:", colors
         for rep in range(repetitions):
             for c, col in enumerate(colors):
-                start_point = (first_exposure_point +
+                start_point = int(first_exposure_point +
                                rep*repetition_points +
                                c*(num_sweeps * self.daq_points_per_sweep +
                                   delay_points))

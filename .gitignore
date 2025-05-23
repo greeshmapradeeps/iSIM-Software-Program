@@ -1,5 +1,11 @@
 # pycache
 __pycache__*
 
-# output
+# Compiled files
+*.pyc
+
+# Output
 *.txt
+*log*
+
+
