@@ -246,7 +246,7 @@ class Display:
   #      icon16 = pyglet.image.load('D:/amsim_code/microscope-icon16.png')	# Don't have these files yet
    #     icon32 = pyglet.image.load('D:/amsim_code/microscope-icon32.png')	# Just try commenting out for now APC 5-Dec-2014
   #      self.window.set_icon(icon16, icon32)								#
-        self.fps_display = pyglet.clock.ClockDisplay()
+        self.fps_display = pyglet.window.FPSDisplay(self.window)  # pyglet.clock.ClockDisplay()
         self.image_x, self.image_y, self.image_scale = 0, 0, 1.0
         self.mouse_hover_pixel_display = pyglet.text.Label(
             '%i, %i, %i'%(0, 0, 0),
