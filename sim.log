@@ -14,12 +14,8 @@ Scanning voltage...
 Done scanning
 Setting downsampling to: 2
 Opening camera...
- Camera handle: 10812464
-
-Error.
-In response to message: set_downsampling, 2
-Subprocess didn't return 'ok':
-''   Save directory: D:\iSIM_data\2025_05_21_NAME_002
+ Camera handle: 119842000
+Save directory: D:\iSIM_data\2025_05_23_gg_001
 Loading voltage to DAQ...
 Number of colors: 1
 Rate: 6400
@@ -36,16 +32,453 @@ Colors: ['488']
 0.0 0.0
 DAQ card scan rate set to 6400 points per second
 Setting shutter mode to: rolling
-Display subprocess poll: 0
-Undelivered message: set_shutter_mode, rolling
-Display subprocess poll: 0
-Undelivered message: ping
-Moving galvo to position: 0 volts
-DAQ card scan rate set to 1000 points per second
-100 points written to each DAQ channel.
+Filter wheel is already at position 0
+Setting piezo control mode to: external_voltage
+Setting images in history to: 20
+Clearing images in history
+Setting images per display to: 100
+Loading voltage to DAQ...
+Number of colors: 1
+Rate: 6400
+Expected delay: 0.007625974
+Delay points: 48
+Parking points: 106
+Z-motion points: 64
+First z-motion points: 960.0
+Actual camera exposure points: 256
+Actual camera exposure time: 0.047455974
+Colors: ['488']
+0.0 10.0
+0.0 10.0
+0.0 0.0
+DAQ card scan rate set to 6400 points per second
+7402 points written to each DAQ channel.
 Scanning voltage...
 Done scanning
-Brightfield mirrors are already off
-Display subprocess poll: 0
-Undelivered message: quit
+Intermediate frames acquired: 20
+
+Acquisition 0
+Frames acquired: 20
+Triggers sent: 20
+
+Saving the last 20 images in the image history as D:\iSIM_data\2025_05_23_gg_001\image000000.tif
+'D:\\iSIM_data\\2025_05_23_gg_001\\image000000.tif'
+Command to ImageJ:
+'run("TIFF Virtual Stack...", "open=D:\\\\iSIM_data\\\\2025_05_23_gg_001\\\\image000000.tif");'
+Setting piezo control mode to: knob
+Skipping stage update
+Saving timelapse here:
+D:\iSIM_data\2025_05_23_gg_001\timelapse_000000
+Acquiring time point 1 of 8
 Filter wheel is already at position 0
+Setting piezo control mode to: external_voltage
+Setting images in history to: 20
+Clearing images in history
+Setting images per display to: 100
+Loading voltage to DAQ...
+Number of colors: 1
+Rate: 6400
+Expected delay: 0.007625974
+Delay points: 48
+Parking points: 106
+Z-motion points: 64
+First z-motion points: 960.0
+Actual camera exposure points: 256
+Actual camera exposure time: 0.047455974
+Colors: ['488']
+0.0 10.0
+0.0 10.0
+0.0 0.0
+DAQ card scan rate set to 6400 points per second
+7402 points written to each DAQ channel.
+Scanning voltage...
+Done scanning
+Intermediate frames acquired: 20
+
+Acquisition 0
+Frames acquired: 20
+Triggers sent: 20
+
+Saving the last 20 images in the image history as D:\iSIM_data\2025_05_23_gg_001\timelapse_000000\image000000.tif
+Setting piezo control mode to: knob
+Done acquiring time point 1 of 8
+Acquiring time point 2 of 8
+Filter wheel is already at position 0
+Setting piezo control mode to: external_voltage
+Setting images in history to: 20
+Clearing images in history
+Setting images per display to: 100
+Loading voltage to DAQ...
+Number of colors: 1
+Rate: 6400
+Expected delay: 0.007625974
+Delay points: 48
+Parking points: 106
+Z-motion points: 64
+First z-motion points: 960.0
+Actual camera exposure points: 256
+Actual camera exposure time: 0.047455974
+Colors: ['488']
+0.0 10.0
+0.0 10.0
+0.0 0.0
+DAQ card scan rate set to 6400 points per second
+7402 points written to each DAQ channel.
+Scanning voltage...
+Done scanning
+Intermediate frames acquired: 20
+
+Acquisition 0
+Frames acquired: 20
+Triggers sent: 20
+
+Saving the last 20 images in the image history as D:\iSIM_data\2025_05_23_gg_001\timelapse_000000\image000001.tif
+Setting piezo control mode to: knob
+Done acquiring time point 2 of 8
+Acquiring time point 3 of 8
+Filter wheel is already at position 0
+Setting piezo control mode to: external_voltage
+Setting images in history to: 20
+Clearing images in history
+Setting images per display to: 100
+Loading voltage to DAQ...
+Number of colors: 1
+Rate: 6400
+Expected delay: 0.007625974
+Delay points: 48
+Parking points: 106
+Z-motion points: 64
+First z-motion points: 960.0
+Actual camera exposure points: 256
+Actual camera exposure time: 0.047455974
+Colors: ['488']
+0.0 10.0
+0.0 10.0
+0.0 0.0
+DAQ card scan rate set to 6400 points per second
+7402 points written to each DAQ channel.
+Scanning voltage...
+Done scanning
+Intermediate frames acquired: 20
+
+Acquisition 0
+Frames acquired: 20
+Triggers sent: 20
+
+Saving the last 20 images in the image history as D:\iSIM_data\2025_05_23_gg_001\timelapse_000000\image000002.tif
+Setting piezo control mode to: knob
+Done acquiring time point 3 of 8
+Acquiring time point 4 of 8
+Filter wheel is already at position 0
+Setting piezo control mode to: external_voltage
+Setting images in history to: 20
+Clearing images in history
+Setting images per display to: 100
+Loading voltage to DAQ...
+Number of colors: 1
+Rate: 6400
+Expected delay: 0.007625974
+Delay points: 48
+Parking points: 106
+Z-motion points: 64
+First z-motion points: 960.0
+Actual camera exposure points: 256
+Actual camera exposure time: 0.047455974
+Colors: ['488']
+0.0 10.0
+0.0 10.0
+0.0 0.0
+DAQ card scan rate set to 6400 points per second
+7402 points written to each DAQ channel.
+Scanning voltage...
+Done scanning
+Intermediate frames acquired: 18
+Intermediate frames acquired: 20
+
+Acquisition 0
+Frames acquired: 20
+Triggers sent: 20
+
+Saving the last 20 images in the image history as D:\iSIM_data\2025_05_23_gg_001\timelapse_000000\image000003.tif
+Setting piezo control mode to: knob
+Done acquiring time point 4 of 8
+Acquiring time point 5 of 8
+Filter wheel is already at position 0
+Setting piezo control mode to: external_voltage
+Setting images in history to: 20
+Clearing images in history
+Setting images per display to: 100
+Loading voltage to DAQ...
+Number of colors: 1
+Rate: 6400
+Expected delay: 0.007625974
+Delay points: 48
+Parking points: 106
+Z-motion points: 64
+First z-motion points: 960.0
+Actual camera exposure points: 256
+Actual camera exposure time: 0.047455974
+Colors: ['488']
+0.0 10.0
+0.0 10.0
+0.0 0.0
+DAQ card scan rate set to 6400 points per second
+7402 points written to each DAQ channel.
+Scanning voltage...
+Done scanning
+Intermediate frames acquired: 20
+
+Acquisition 0
+Frames acquired: 20
+Triggers sent: 20
+
+Saving the last 20 images in the image history as D:\iSIM_data\2025_05_23_gg_001\timelapse_000000\image000004.tif
+Setting piezo control mode to: knob
+Done acquiring time point 5 of 8
+Acquiring time point 6 of 8
+Filter wheel is already at position 0
+Setting piezo control mode to: external_voltage
+Setting images in history to: 20
+Clearing images in history
+Setting images per display to: 100
+Loading voltage to DAQ...
+Number of colors: 1
+Rate: 6400
+Expected delay: 0.007625974
+Delay points: 48
+Parking points: 106
+Z-motion points: 64
+First z-motion points: 960.0
+Actual camera exposure points: 256
+Actual camera exposure time: 0.047455974
+Colors: ['488']
+0.0 10.0
+0.0 10.0
+0.0 0.0
+DAQ card scan rate set to 6400 points per second
+7402 points written to each DAQ channel.
+Scanning voltage...
+Done scanning
+Intermediate frames acquired: 19
+Intermediate frames acquired: 20
+
+Acquisition 0
+Frames acquired: 20
+Triggers sent: 20
+
+Saving the last 20 images in the image history as D:\iSIM_data\2025_05_23_gg_001\timelapse_000000\image000005.tif
+Setting piezo control mode to: knob
+Done acquiring time point 6 of 8
+Acquiring time point 7 of 8
+Filter wheel is already at position 0
+Setting piezo control mode to: external_voltage
+Setting images in history to: 20
+Clearing images in history
+Setting images per display to: 100
+Loading voltage to DAQ...
+Number of colors: 1
+Rate: 6400
+Expected delay: 0.007625974
+Delay points: 48
+Parking points: 106
+Z-motion points: 64
+First z-motion points: 960.0
+Actual camera exposure points: 256
+Actual camera exposure time: 0.047455974
+Colors: ['488']
+0.0 10.0
+0.0 10.0
+0.0 0.0
+DAQ card scan rate set to 6400 points per second
+7402 points written to each DAQ channel.
+Scanning voltage...
+Done scanning
+Intermediate frames acquired: 20
+
+Acquisition 0
+Frames acquired: 20
+Triggers sent: 20
+
+Saving the last 20 images in the image history as D:\iSIM_data\2025_05_23_gg_001\timelapse_000000\image000006.tif
+Setting piezo control mode to: knob
+Done acquiring time point 7 of 8
+Acquiring time point 8 of 8
+Filter wheel is already at position 0
+Setting piezo control mode to: external_voltage
+Setting images in history to: 20
+Clearing images in history
+Setting images per display to: 100
+Loading voltage to DAQ...
+Number of colors: 1
+Rate: 6400
+Expected delay: 0.007625974
+Delay points: 48
+Parking points: 106
+Z-motion points: 64
+First z-motion points: 960.0
+Actual camera exposure points: 256
+Actual camera exposure time: 0.047455974
+Colors: ['488']
+0.0 10.0
+0.0 10.0
+0.0 0.0
+DAQ card scan rate set to 6400 points per second
+7402 points written to each DAQ channel.
+Scanning voltage...
+Done scanning
+Intermediate frames acquired: 20
+
+Acquisition 0
+Frames acquired: 20
+Triggers sent: 20
+
+Saving the last 20 images in the image history as D:\iSIM_data\2025_05_23_gg_001\timelapse_000000\image000007.tif
+Setting piezo control mode to: knob
+Done acquiring time point 8 of 8
+Time lapse finished.
+Lasers: ['488']
+Slices: [-10.0, -9.0, -8.0, -7.0, -6.0, -5.0, -4.0, -3.0, -2.0, -1.0, 0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0]
+Frames: [0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+'D:\\iSIM_data\\2025_05_23_gg_001\\timelapse_000000\\image000007.tif'
+Command to ImageJ:
+'run("Image Sequence...", "open=D:\\\\iSIM_data\\\\2025_05_23_gg_001\\\\timelapse_000000\\\\image000007.tif number=99999 starting=1 increment=1 scale=100 file=[] or=[] sort"); run("Stack to Hyperstack...", "order=xyczt(default) channels=1 slices=20 frames=8 display=Grayscale");'
+Filter wheel is already at position 0
+Setting images in history to: 8
+Clearing images in history
+Setting images per display to: 100
+Loading voltage to DAQ...
+Number of colors: 1
+Rate: 6400
+Expected delay: 0.007625974
+Delay points: 48
+Parking points: 106
+Z-motion points: 0
+First z-motion points: 0
+Actual camera exposure points: 256
+Actual camera exposure time: 0.047455974
+Colors: ['488']
+0.0 10.0
+0.0 10.0
+0.0 0.0
+DAQ card scan rate set to 6400 points per second
+2596 points written to each DAQ channel.
+Scanning voltage...
+Done scanning
+Intermediate frames acquired: 8
+
+Acquisition 0
+Frames acquired: 8
+Triggers sent: 8
+
+Saving the last 8 images in the image history as D:\iSIM_data\2025_05_23_gg_001\image000001.tif
+'D:\\iSIM_data\\2025_05_23_gg_001\\image000001.tif'
+Command to ImageJ:
+'run("TIFF Virtual Stack...", "open=D:\\\\iSIM_data\\\\2025_05_23_gg_001\\\\image000001.tif");'
+Setting piezo control mode to: knob
+Time lapse finished.
+Skipping stage update
+Filter wheel is already at position 0
+Setting piezo control mode to: external_voltage
+Setting images in history to: 1
+Clearing images in history
+Setting images per display to: 100
+Loading voltage to DAQ...
+Number of colors: 1
+Rate: 6400
+Expected delay: 0.007625974
+Delay points: 48
+Parking points: 106
+Z-motion points: 64
+First z-motion points: 64.0
+Actual camera exposure points: 256
+Actual camera exposure time: 0.047455974
+Colors: ['488']
+0.0 10.0
+0.0 10.0
+0.0 0.0
+DAQ card scan rate set to 6400 points per second
+468 points written to each DAQ channel.
+Scanning voltage...
+Done scanning
+Intermediate frames acquired: 1
+
+Acquisition 0
+Frames acquired: 1
+Triggers sent: 1
+
+Saving the last 1 images in the image history as D:\iSIM_data\2025_05_23_gg_001\image000002.tif
+'D:\\iSIM_data\\2025_05_23_gg_001\\image000002.tif'
+Command to ImageJ:
+'run("TIFF Virtual Stack...", "open=D:\\\\iSIM_data\\\\2025_05_23_gg_001\\\\image000002.tif");'
+Setting piezo control mode to: knob
+Skipping stage update
+Filter wheel is already at position 0
+Setting piezo control mode to: external_voltage
+Setting images in history to: 11
+Clearing images in history
+Setting images per display to: 100
+Loading voltage to DAQ...
+Number of colors: 1
+Rate: 6400
+Expected delay: 0.007625974
+Delay points: 48
+Parking points: 106
+Z-motion points: 64
+First z-motion points: 64.0
+Actual camera exposure points: 256
+Actual camera exposure time: 0.047455974
+Colors: ['488']
+0.0 10.0
+0.0 10.0
+0.0 0.0
+DAQ card scan rate set to 6400 points per second
+3668 points written to each DAQ channel.
+Scanning voltage...
+Done scanning
+Intermediate frames acquired: 11
+
+Acquisition 0
+Frames acquired: 11
+Triggers sent: 11
+
+Saving the last 11 images in the image history as D:\iSIM_data\2025_05_23_gg_001\image000003.tif
+'D:\\iSIM_data\\2025_05_23_gg_001\\image000003.tif'
+Command to ImageJ:
+'run("TIFF Virtual Stack...", "open=D:\\\\iSIM_data\\\\2025_05_23_gg_001\\\\image000003.tif");'
+Setting piezo control mode to: knob
+Filter wheel is already at position 0
+Setting piezo control mode to: external_voltage
+Setting images in history to: 16
+Clearing images in history
+Setting images per display to: 100
+Loading voltage to DAQ...
+Number of colors: 1
+Rate: 6400
+Expected delay: 0.007625974
+Delay points: 48
+Parking points: 106
+Z-motion points: 64
+First z-motion points: 960.0
+Actual camera exposure points: 256
+Actual camera exposure time: 0.047455974
+Colors: ['488']
+0.0 10.0
+0.0 10.0
+0.0 0.0
+DAQ card scan rate set to 6400 points per second
+6122 points written to each DAQ channel.
+Scanning voltage...
+Done scanning
+Intermediate frames acquired: 15
+Intermediate frames acquired: 16
+
+Acquisition 0
+Frames acquired: 16
+Triggers sent: 16
+
+Saving the last 16 images in the image history as D:\iSIM_data\2025_05_23_gg_001\image000004.tif
+'D:\\iSIM_data\\2025_05_23_gg_001\\image000004.tif'
+Command to ImageJ:
+'run("TIFF Virtual Stack...", "open=D:\\\\iSIM_data\\\\2025_05_23_gg_001\\\\image000004.tif");'
+Setting piezo control mode to: knob
+Skipping stage update
